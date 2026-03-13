@@ -1,0 +1,19 @@
+
+JDU_2024_0002 1111 aa aa PROGRAMMING_LANGUAGE aa_aa@jdu.edu.ph 12345678909
+JDU_2024_0004 1111 aa aa PROGRAMMING_LANGUAGE aa_aa@jdu.edu.ph 12345678909
+JDU_2024_0006 1111 aa aa PROGRAMMING_LANGUAGE aa_aa@jdu.edu.ph 12345678909
+JDU_2024_0008 1111 aa aa PROGRAMMING_LANGUAGE aa_aa@jdu.edu.ph 12345678909
+JDU_2024_0011 1111 qq eee INFORMATION_MANAGEMENT qq_eee@jdu.edu.ph 12345678987
+JDU_2024_0013 1111 qq eeeq INFORMATION_MANAGEMENT qq_eeeq@jdu.edu.ph 12345678987
+JDU_2024_0019     _@jdu.edu.ph 
+JDU_2024_0020     _@jdu.edu.ph 
+JDU_2024_0021     _@jdu.edu.ph 
+JDU_2024_0021     _@jdu.edu.ph 
+JDU_2024_0021     _@jdu.edu.ph 
+JDU_2024_0025     _@jdu.edu.ph 
+JDU_2024_0026     _@jdu.edu.ph 
+JDU_2024_0026     _@jdu.edu.ph 
+JDU_2024_0039     _@jdu.edu.ph 
+JDU_2024_0040     _@jdu.edu.ph 
+JDU_2024_0045 bakla marvin ll INFORMATION_MANAGEMENT marvin_ll@jdu.edu.ph 09876542131
+JDU_2024_0047 1234 josh deus IT_ELECTIVE josh_deus@jdu.edu.ph 09876543211
